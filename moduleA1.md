@@ -63,13 +63,14 @@ sysctl net.ipv4.ip_forward
 ```
 apt-get update && apt-get install -y iptables
 ```
+```
 iptables -t nat -F
 iptables -t nat -A POSTROUTING -s 172.16.1.0/28 -o enp7s1 -j MASQUERADE
 iptables -t nat -A POSTROUTING -s 172.16.2.0/28 -o enp7s1 -j MASQUERADE
 iptables-save > /etc/sysconfig/iptables
 systemctl restart iptables.service
 ```
-
+```
 iptables -t nat -L -n -v
 ```
 HQ-RTR
@@ -80,6 +81,7 @@ echo "172.16.1.2/28" > /etc/net/ifaces/enp7s1/ipv4address
 echo "default via 172.16.1.1" > /etc/net/ifaces/enp7s1/ipv4route
 echo "nameserver 77.88.8.8" > /etc/net/ifaces/enp7s1/resolv.conf
 systemctl restart network
+```
 ```
 ip -c -br -4 a
 ip -c r
@@ -94,6 +96,7 @@ echo "172.16.2.2/28" > /etc/net/ifaces/enp7s1/ipv4address
 echo "default via 172.16.2.1" > /etc/net/ifaces/enp7s1/ipv4route
 echo "nameserver 77.88.8.8" > /etc/net/ifaces/enp7s1/resolv.conf
 systemctl restart network
+```
 ```
 ip -c -br -4 a
 ip -c r
@@ -122,6 +125,7 @@ echo "default via 192.168.100.1" > /etc/net/ifaces/enp7s1.100/ipv4route
 echo "nameserver 77.88.8.8" > /etc/net/ifaces/enp7s1.100/resolv.conf
 systemctl restart network
 ```
+```
 ip -c -br -4 a
 ip -c r
 cat /etc/resolv.conf
@@ -134,6 +138,7 @@ echo "192.168.0.2/28" > /etc/net/ifaces/enp7s1/ipv4address
 echo "default via 192.168.0.1" > /etc/net/ifaces/enp7s1/ipv4route
 echo "nameserver 77.88.8.8" > /etc/net/ifaces/enp7s1/resolv.conf
 systemctl restart network
+```
 ```
 ip -c -br -4 a
 ip -c r
