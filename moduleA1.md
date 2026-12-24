@@ -456,6 +456,10 @@ BR-RTR
 ```
 sed -i "s/net.ipv4.ip_forward = 0/net.ipv4.ip_forward = 1/g" /etc/net/sysctl.conf
 sysctl -p /etc/net/sysctl.conf
+apt-get update && apt-get install -y iptables
+iptables -t nat -A POSTROUTING -s 192.168.0.0/28 -o enp7s1 -j MASQUERADE
+iptables-save > /etc/sysconfig/iptables
+systemctl enable --now iptables.service
 ```
 HQ-SRV
 ```
