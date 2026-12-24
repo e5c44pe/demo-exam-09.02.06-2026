@@ -1,5 +1,8 @@
 # demo-exam-09.02.06-2026
+<img width="650" height="668" alt="image" src="https://github.com/user-attachments/assets/24c9b4d9-efb7-4248-983e-14cafaf97fe1" />
+
 <img width="686" height="461" alt="image" src="https://github.com/user-attachments/assets/b44070e3-4c26-49d3-8272-17c6f80e5aae" />
+
 Инструкция по выполнению демонстрационного экзамена 09.02.06 (2026 год)
 
 ISP
