@@ -455,6 +455,11 @@ EOF
 ```
 systemctl enable --now dhcpd.service
 ```
+BR-RTR
+```
+sed -i "s/net.ipv4.ip_forward = 0/net.ipv4.ip_forward = 1/g" /etc/net/sysctl.conf
+sysctl -p /etc/net/sysctl.conf
+```
 HQ-SRV
 ```
 cat <<EOF > /etc/dnsmasq.conf
