@@ -582,7 +582,3 @@ timedatectl set-timezone Europe/Moscow
 timedatectl
 ```
 <img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/34f0db6e-ab63-4630-837e-ca9de07662bc" />
-
-```
-timedatectl set-timezone Europe/Moscow
-```
