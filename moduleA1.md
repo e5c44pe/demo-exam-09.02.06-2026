@@ -6,10 +6,12 @@
 Инструкция по выполнению демонстрационного экзамена 09.02.06 (2026 год)
 
 ISP
-'''
-hostnamectl set-hostname isp; exec bash
+```
+hostnamectl set-hostname isp
 sed -i "s/HOSTNAME=.*/HOSTNAME=isp/g" /etc/sysconfig/network
-'''
+exec bash
+```
+
 HQ-RTR
 
 hostnamectl set-hostname hq-rtr.au-team.irpo; exec bash
