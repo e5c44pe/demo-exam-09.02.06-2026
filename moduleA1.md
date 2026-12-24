@@ -36,10 +36,6 @@ HQ-CLI
 hostnamectl set-hostname hq-cli.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-cli.au-team.irpo/g" /etc/sysconfig/network
 ```
-ISP , HQ-RTR , BR-RTR , HQ-SRV , HQ-CLI , BR-SRV
-```
-apt-get update && apt-get install -y tzdata
-```
 ```
 timedatectl set-timezone Europe/Moscow
 ```
@@ -503,4 +499,11 @@ host 192.168.200.1
 host 192.168.100.2
 host 192.168.200.2
 host ya.ru
+```
+ISP , HQ-RTR , BR-RTR , HQ-SRV , HQ-CLI , BR-SRV
+```
+apt-get update && apt-get install -y tzdata
+```
+```
+timedatectl set-timezone Europe/Moscow
 ```
