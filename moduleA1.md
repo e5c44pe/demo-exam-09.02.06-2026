@@ -7,36 +7,35 @@
 
 ISP
 ```
-hostnamectl set-hostname isp
-sed -i "s/HOSTNAME=.*/HOSTNAME=isp/g" /etc/sysconfig/network
-exec bash
+hostnamectl set-hostname isp; exec bash
+sed -i "s/HOSTNAME=.*/HOSTNAME=isp/g" /etc/sysconfig/network exec bash
 ```
 
 HQ-RTR
-
+```
 hostnamectl set-hostname hq-rtr.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-rtr.au-team.irpo/g" /etc/sysconfig/network
-
+```
 BR-RTR
-
+```
 hostnamectl set-hostname br-rtr.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=br-rtr.au-team.irpo/g" /etc/sysconfig/network
-
+```
 HQ-SRV
-
+```
 hostnamectl set-hostname hq-srv.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-srv.au-team.irpo/g" /etc/sysconfig/network
-
+```
 BR-SRV
-
+```
 hostnamectl set-hostname br-srv.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=br-srv.au-team.irpo/g" /etc/sysconfig/network
-
+```
 HQ-CLI
-
+```
 hostnamectl set-hostname hq-cli.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-cli.au-team.irpo/g" /etc/sysconfig/network
-
+```
 ISP
 
 echo "TYPE=eth" > /etc/net/ifaces/enp7s1/options
