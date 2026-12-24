@@ -36,9 +36,6 @@ HQ-CLI
 hostnamectl set-hostname hq-cli.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-cli.au-team.irpo/g" /etc/sysconfig/network
 ```
-```
-timedatectl set-timezone Europe/Moscow
-```
 ISP
 ```
 echo "TYPE=eth" > /etc/net/ifaces/enp7s1/options
