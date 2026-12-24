@@ -3,7 +3,8 @@
 
 <img width="686" height="461" alt="image" src="https://github.com/user-attachments/assets/b44070e3-4c26-49d3-8272-17c6f80e5aae" />
 
-<img width="1135" height="734" alt="image" src="https://github.com/user-attachments/assets/62c030ce-d10f-479a-9975-c50ef7d94c0e" />
+<img width="1134" height="607" alt="image" src="https://github.com/user-attachments/assets/4d8daf20-a0a8-47b6-b3f3-257cac984683" />
+
 
 Вот топология данного экзамена а далее :
 Инструкция по выполнению демонстрационного экзамена 09.02.06 (2026 год)
