@@ -10,37 +10,44 @@
 Инструкция по выполнению демонстрационного экзамена 09.02.06 (2026 год)
 
 ISP
+задаётся имя хоста isp
 ```
 hostnamectl set-hostname isp; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=isp/g" /etc/sysconfig/network
 ```
 
 HQ-RTR
+задаётся имя хоста hq-rtr.au-team.irpo
 ```
 hostnamectl set-hostname hq-rtr.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-rtr.au-team.irpo/g" /etc/sysconfig/network
 ```
 BR-RTR
+задаётся имя хоста br-rtr.au-team.irpo
 ```
 hostnamectl set-hostname br-rtr.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=br-rtr.au-team.irpo/g" /etc/sysconfig/network
 ```
 HQ-SRV
+задаётся имя хоста hq-srv.au-team.irpo
 ```
 hostnamectl set-hostname hq-srv.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-srv.au-team.irpo/g" /etc/sysconfig/network
 ```
 BR-SRV
+задаётся имя хоста hq-srv.au-team.irpo
 ```
 hostnamectl set-hostname br-srv.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=br-srv.au-team.irpo/g" /etc/sysconfig/network
 ```
 HQ-CLI
+задаётся имя хоста hq-cli.au-team.irpo
 ```
 hostnamectl set-hostname hq-cli.au-team.irpo; exec bash
 sed -i "s/HOSTNAME=.*/HOSTNAME=hq-cli.au-team.irpo/g" /etc/sysconfig/network
 ```
 ISP
+настраиваются интерфейсы (enp7s1 по DHCP, 172.16.1.1/28, 172.16.2.1/28), включается ip_forward, ставится iptables и настраивается NAT для выхода офисов в интернет.
 ```
 echo "TYPE=eth" > /etc/net/ifaces/enp7s1/options
 echo "BOOTPROTO=dhcp" >> /etc/net/ifaces/enp7s1/options
@@ -74,6 +81,7 @@ systemctl restart iptables.service
 iptables -t nat -L -n -v
 ```
 HQ-RTR
+настраивается внешний интерфейс enp7s1 (172.16.1.2/28), шлюз и DNS, проверяется пинг в интернет (ya.ru).
 ```
 mkdir -p /etc/net/ifaces/enp7s1
 echo "TYPE=eth" > /etc/net/ifaces/enp7s1/options
