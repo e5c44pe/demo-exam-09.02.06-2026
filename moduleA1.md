@@ -8,7 +8,7 @@
 ISP
 ```
 hostnamectl set-hostname isp; exec bash
-sed -i "s/HOSTNAME=.*/HOSTNAME=isp/g" /etc/sysconfig/network exec bash
+sed -i "s/HOSTNAME=.*/HOSTNAME=isp/g" /etc/sysconfig/network
 ```
 
 HQ-RTR
