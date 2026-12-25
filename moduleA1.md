@@ -239,6 +239,12 @@ echo "192.168.200.1/24" > /etc/net/ifaces/enp7s2.200/ipv4address
 ```
 systemctl restart network
 ```
+```
+systemctl restart dhcpd
+```
+```
+systemctl status dhcpd
+```
 !!!!!!!!!!!!проверка!!!!!!!!!!!!!
 ```
 ip -c -br -4 a
